@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green & Red Flags sa Relasyon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px currentColor; }
+            50% { box-shadow: 0 0 20px currentColor, 0 0 30px currentColor; }
+            100% { box-shadow: 0 0 5px currentColor; }
+        }
+        
+        .glow-text {
+            animation: glow 2s ease-in-out infinite;
+        }
+        
+        .flag-image {
+            transition: all 0.3s ease;
+        }
+        
+        .flag-image:hover {
+            transform: scale(1.05);
+        }
+        
+        .green-flag {
+            fill: #22c55e;
+        }
+        
+        .red-flag {
+            fill: #ef4444;
+        }
+        
+        .neutral-flag {
+            fill: #6b7280;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+    <div class="container mx-auto px-4 py-8 max-w-4xl">
+        <h1 class="text-3xl font-bold text-center mb-8">Mga Green at Red Flags sa Relasyon</h1>
+        
+        <!-- Green Flags Section -->
+        <section class="mb-12 bg-white rounded-lg shadow-md p-6">
+            <h2 class="text-2xl font-semibold mb-4 text-green-600">🟢 Green Flags (Posibleng Magandang Senyas)</h2>
+            
+            <table class="w-full border-collapse">
+                <tbody>
+                    <!-- 3-Month Rule -->
+                    <tr class="border-b hover:bg-green-50 transition-colors duration-200">
+                        <td class="py-4 pr-4 font-medium text-gray-700 w-1/4">3-Month Rule</td>
+                        <td class="py-4 pl-4 text-gray-800 flex items-center gap-4">
+                            <svg class="flag-image green-flag w-8 h-8 cursor-pointer" id="green1" viewBox="0 0 24 24">
+                                <path d="M14,6L18,10L14,14V11H6V9H14V6Z"/>
+                            </svg>
+                            <span class="glow-text text-green-600">Makamove on pagkatapos ng tatlong buwan ay positibo.</span>
+                        </td>
+                    </tr>
+                    
+                    <!-- 4 "Ber" Months -->
+                    <tr class="border-b hover:bg-green-50 transition-colors duration-200">
+                        <td class="py-4 pr-4 font-medium text-gray-700">4 "Ber" Months (Disyembre-Marso)</td>
+                        <td class="py-4 pl-4 text-gray-800 flex items-center gap-4">
+                            <svg class="flag-image green-flag w-8 h-8 cursor-pointer" id="green2" viewBox="0 0 24 24">
+                                <path d="M14,6L18,10L14,14V11H6V9H14V6Z"/>
+                            </svg>
+                            <span class="glow-text text-green-600">Makamove on pagkatapos ng apat na buwan ay positibo.</span>
+                        </td>
+                    </tr>
+                    
+                    <!-- 1-Year New Year Resolution -->
+                    <tr class="hover:bg-green-50 transition-colors duration-200">
+                        <td class="py-4 pr-4 font-medium text-gray-700">1-Year New Year Resolution</td>
+                        <td class="py-4 pl-4 text-gray-800 flex items-center gap-4">
+                            <svg class="flag-image green-flag w-8 h-8 cursor-pointer" id="green3" viewBox="0 0 24 24">
+                                <path d="M14,6L18,10L14,14V11H6V9H14V6Z"/>
+                            </svg>
+                            <span class="glow-text text-green-600">Makamove on pagkatapos ng isang taon (365 araw) ay positibo, lalo na kapag nagbago ang taon.</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <!-- Red Flags Section -->
+        <section class="mb-12 bg-white rounded-lg shadow-md p-6">
+            <h2 class="text-2xl font-semibold mb-4 text-red-600">🔴 Red Flags (Mga Pulang Senyas - Babala)</h2>
+            
+            <table class="w-full border-collapse">
+                <tbody>
+                    <!-- 3-Month Rule (Negative) -->
+                    <tr class="border-b hover:bg-red-50 transition-colors duration-200">
+                        <td class="py-4 pr-4 font-medium text-gray-700">3-Month Rule</td>
+                        <td class="py-4 pl-4 text-gray-800 flex items-center gap-4">
+                            <svg class="flag-image red-flag w-8 h-8 cursor-pointer" id="red1" viewBox="0 0 24 24">
+                                <path d="M14,6L18,10L14,14V11H6V9H14V6Z"/>
+                            </svg>
+                            <span class="glow-text text-red-600">Hindi makamove on matapos ang tatlong buwan, lalo na kung mayroong ikatlong partido (third party).</span>
+                        </td>
+                    </tr>
+                    
+                    <!-- 4 "Ber" Months (Negative) -->
+                    <tr class="border-b hover:bg-red-50 transition-colors duration-200">
+                        <td class="py-4 pr-4 font-medium text-gray-700">4 "Ber" Months</td>
+                        <td class="py-4 pl-4 text-gray-800 flex items-center gap-4">
+                            <svg class="flag-image red-flag w-8 h-8 cursor-pointer" id="red2" viewBox="0 0 24 24">
+                                <path d="M14,6L18,10L14,14V11H6V9H14V6Z"/>
+                            </svg>
+                            <span class="glow-text text-red-600">Hindi makamove on matapos ang apat na buwan ("ber" months), lalo na kung mayroong ikatlong partido. Huwag maging tanga; isipin ang oras.</span>
+                        </td>
+                    </tr>
+                    
+                    <!-- 1-Year New Year (Negative) -->
+                    <tr class="border-b hover:bg-red-50 transition-colors duration-200">
+                        <td class="py-4 pr-4 font-medium text-gray-700">1-Year New Year</td>
+                        <td class="py-4 pl-4 text-gray-800 flex items-center gap-4">
+                            <svg class="flag-image red-flag w-8 h-8 cursor-pointer" id="red3" viewBox="0 0 24 24">
+                                <path d="M14,6L18,10L14,14V11H6V9H14V6Z"/>
+                            </svg>
+                            <span class="glow-text text-red-600">Hindi makamove on matapos ang isang taon (365 araw), lalo na kung nabuntis ka ng iyong ex o ginamit ka bilang rebound. Huwag ulitin ang mga paghihiwalay; kung gawin mo ulit, talagang katangahan.</span>
+                        </td>
+                    </tr>
+                    
+                    <!-- 7-10 Year Itch (Marriage) -->
+                    <tr class="hover:bg-red-50 transition-colors duration-200">
+                        <td class="py-4 pr-4 font-medium text-gray-700">7-10 Year Itch (Marriage)</td>
+                        <td class="py-4 pl-4 text-gray-800 flex items-center gap-4">
+                            <svg class="flag-image red-flag w-8 h-8 cursor-pointer" id="red4" viewBox="0 0 24 24">
+                                <path d="M14,6L18,10L14,14V11H6V9H14V6Z"/>
+                            </svg>
+                            <span class="glow-text text-red-600">Matapos 3,650 araw (10 taon), ito ay malaking pulang senyas. Kung hindi ka nakakamove on, maaari kang maunahan ng polygamy (maramihang asawa) o bigamy. Huwag hayaan silang gamitin ka; kailangan mong umalis at hanapin ang iba. Mahalaga ang pag-ibig sa sarili.</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <!-- Additional Notes Section -->
+        <section class="mb-12 bg-white rounded-lg shadow-md p-6">
+            <h2 class="text-2xl font-semibold mb-4 text-blue-600">ℹ️ Kaalaman (Additional Notes)</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                <li>Minsan, ang mga "slots" o "loyal sa casino era" ay nauugnay sa polygamy (maramihang kasintahan).</li>
+                <li>Ang mga "third wheels" ay tumutukoy sa mga taong nakikialam sa relasyon.</li>
+                <li>Ang "concubinage" (pag-aari ng kasintahan) ay ibang bagay kaysa sa "adultery" (pangangailangan ng kasal). Kailangan mong ihanda ang iyong sarili.</li>
+            </ul>
+        </section>
+        
+        <!-- Overall Message Section -->
+        <section class="bg-white rounded-lg shadow-md p-6">
+            <h2 class="text-2xl font-semibold mb-4 text-purple-600">💡 Pangkalahatang Balita (Overall Message)</h2>
+            <p class="text-gray-700 leading-relaxed">
+                Ang pagiging handa na umalis at mag-move on pagkatapos ng ilang panahon ay mahalaga, lalo na kung mayroong mga problema tulad ng ikatlong partido o paggamit bilang rebound. Huwag hayaan ang mga ex na gamitin ka; kailangan mong umalis at hanapin ang mas magandang buhay para sa iyong sarili. Mahalaga ang pag-ibig sa sarili.
+            </p>
+        </section>
+    </div>
+
+    <script>
+        // Voice synthesis setup
+        const synth = window.speechSynthesis;
+        let utterance = null;
+
+        // Flag click handlers
+        document.querySelectorAll('.flag-image').forEach(flag => {
+            flag.addEventListener('click', function() {
+                const flagId = this.id;
+                
+                // Toggle flag color
+                if (this.classList.contains('green-flag')) {
+                    this.classList.remove('green-flag');
+                    this.classList.add('neutral-flag');
+                } else if (this.classList.contains('neutral-flag')) {
+                    this.classList.remove('neutral-flag');
+                    this.classList.add('red-flag');
+                } else {
+                    this.classList.remove('red-flag');
+                    this.classList.add('green-flag');
+                }
+
+                // Get corresponding text
+                const row = this.closest('tr');
+                const textElement = row.querySelector('span');
+                const textContent = textElement.textContent.trim();
+                
+                // Speak the text
+                speakText(textContent);
+                
+                // Change text color temporarily
+                textElement.style.color = '#fbbf24'; // Yellow/orange
+                
+                setTimeout(() => {
+                    if (row.closest('section').querySelector('h2').textContent.includes('Green')) {
+                        textElement.style.color = '#22c55e';
+                    } else {
+                        textElement.style.color = '#ef4444';
+                    }
+                }, 2000);
+            });
+        });
+
+        function speakText(text) {
+            // Cancel previous speech
+            if (utterance && synth.speaking) {
+                synth.cancel();
+            }
+            
+            // Create new utterance
+            utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'tl-PH'; // Tagalog language
+            utterance.rate = 0.8; // Slightly slower rate
+            utterance.pitch = 1.0;
+            
+            // Add event listeners for completion
+            utterance.onend = () => {
+                console.log('Speech completed');
+            };
+            
+            utterance.onerror = (event) => {
+                console.error('Speech error:', event.error);
+            };
+            
+            // Speak the text
+            synth.speak(utterance);
+        }
+    </script>
+</body>
+</html>
